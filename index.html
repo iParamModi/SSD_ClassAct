@@ -2,63 +2,250 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>My Profile</title>
+  <title>Param Modi - Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #0d0d0d; /* midnight black */
+      color: #f1f1f1;
+      line-height: 1.7;
+      font-size: 17px;
+    }
+    header {
+      text-align: center;
+      padding: 80px 20px;
+      background: #111;
+    }
+    header img {
+      border-radius: 50%;
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border: 4px solid white;
+      margin-bottom: 10px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.3);
+    }
+    header h1 {
+      margin: 10px 0 5px;
+      font-size: 2.4em;
+      font-weight: bold;
+    }
+    header p {
+      font-size: 1.15em;
+      margin: 8px 0;
+    }
+
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 60px 25px;
+    }
+    h2 {
+      font-size: 1.8em;
+      margin-bottom: 25px;
+      color: #fff;
+      display: inline-block;
+      border-bottom: 2px solid #ff3366;
+      padding-bottom: 5px;
+    }
+
+    .card {
+      background: #1a1a1a;
+      padding: 30px;
+      border-radius: 14px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+      margin-bottom: 35px;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 25px;
+    }
+    .project-card {
+      background: #1a1a1a;
+      padding: 25px;
+      border-radius: 14px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+      transition: all 0.25s ease;
+    }
+    .project-card:hover {
+      transform: translateY(-5px) scale(1.01);
+      box-shadow: 0 12px 28px rgba(0,0,0,0.35);
+    }
+    .project-card h3 {
+      margin-top: 0;
+      font-size: 1.4em;
+      color: #ff6699;
+    }
+    .project-card ul {
+      margin: 10px 0 0 20px;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 14px;
+      padding: 7px 14px;
+      background: #ff3366;
+      color: white;
+      border-radius: 12px;
+      text-decoration: none;
+      font-size: 0.85em;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #e62e5c;
+      transform: scale(1.05);
+    }
+
+    .skills span {
+      background: #333;
+      color: white;
+      padding: 6px 12px;
+      border-radius: 20px;
+      margin: 5px;
+      display: inline-block;
+      font-size: 0.9em;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+    }
+
+    .socials {
+      text-align: center;
+      margin: 40px 0 20px;
+    }
+    .socials a {
+      display: inline-block;
+      margin: 10px;
+      font-size: 1.05em;
+      padding: 10px 16px;
+      border-radius: 50px;
+      text-decoration: none;
+      color: white;
+      transition: transform 0.25s ease;
+    }
+    .socials a:hover {
+      transform: translateY(-4px) scale(1.05);
+    }
+    .github { background: #24292e; }
+    .leetcode { background: #f89f1b; }
+    .linkedin { background: #0077b5; }
+    .email { background: #dd4b39; }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #111;
+      color: #bbb;
+      font-size: 0.95em;
+    }
+  </style>
 </head>
 <body>
 
-  <table border="0" cellspacing="15">
-    <tr>
-      <!-- Left column (photo) -->
-      <td valign="top">
-        <img src="Image.jpg" alt="Param Modi" width="180">
-      </td>
+  <header>
+    <h1>Param Modi</h1>
+    <p>M.Tech CSE @ IIIT Hyderabad | Software Developer | Competitive Programmer</p>
+  </header>
 
-      <!-- Right column (name + about) -->
-      <td valign="top">
-        <h1>Param Modi</h1>
-        <h2>About</h2>
-        <font size="5">
-          I am Param Modi. I completed my B.E. in Computer Engineering and currently pursuing my M.Tech in Computer Science Engineering. 
-          I am good in C, C++, DSA, and currently exploring new technologies to grow as a software developer.
-        </font>
-      </td>
-    </tr>
-  </table>
+  <section>
+    <div class="card">
+      <h2>About Me</h2>
+      <p>
+        I am Param Modi, passionate about building scalable software and exploring system-level programming.  
+        Currently pursuing my M.Tech in Computer Science Engineering at IIIT Hyderabad, I enjoy solving complex problems,  
+        diving deep into algorithms, and creating impactful projects. With experience in backend development and a  
+        strong foundation in C/C++, DSA, and Linux, I aspire to contribute to cutting-edge technologies in top companies.
+      </p>
+    </div>
 
-  <hr>
+    <div class="card">
+      <h2>Education</h2>
+      <p><b>M.Tech in Computer Science Engineering</b> — IIIT Hyderabad (2025–Present)</p>
+      <p><b>B.E. in Computer Engineering</b> — MBIT (2021–2025) | CGPA: 8.42</p>
+    </div>
 
-  <h2>Education</h2>
-  <font size="5">
-    • M.Tech CSE — IIIT Hyderabad — 2025-Present <br>
-    • B.E. CE — MBIT — 2021-2025
-  </font>
-  
-   <hr>
+    <div class="card">
+      <h2>Experience</h2>
+      <p><b>Software Developer Intern</b> — DreamsThird Eye Innovative, Gujarat (Jan 2025 – Apr 2025)</p>
+      <ul>
+        <li>Worked on backend development and API integration.</li>
+        <li>Gained hands-on experience in system-level programming and debugging.</li>
+      </ul>
+    </div>
 
-<h2>Education</h2>
-<ul>
-  <li><font size="5"><b>M.Tech CSE</b> — IIIT Hyderabad (2025-Present)</font></li>
-  <li><font size="5"><b>B.E. CE</b> — MBIT (2021-2025)</font></li>
-</ul>
+    <div class="card">
+      <h2>Projects</h2>
+      <div class="projects">
+        <div class="project-card">
+          <h3>Content-Aware Image Resizing (Seam Carving)</h3>
+          <ul>
+            <li>Developed an intelligent image resizing tool in C++ using <b>OpenCV</b> and <b>Seam Carving algorithm</b>.</li>
+            <li>Implemented an <b>energy function</b> to identify significant pixels and preserve content during resizing.</li>
+            <li>Designed <b>dynamic programming</b> for minimum-energy seam calculation.</li>
+            <li>Provided <b>real-time visualization</b> with OpenCV for seamless user experience.</li>
+            <li>Applications: adaptive media resizing for web, mobile, and responsive UI.</li>
+          </ul>
+          <a href="https://github.com/iParamModi/Image_Resizing" class="btn">🔗 Explore Project</a>
+        </div>
 
-  
-   <hr>
+        <div class="project-card">
+          <h3>POSIX Shell Implementation</h3>
+          <ul>
+            <li>Built a <b>POSIX-compliant shell</b> in C++ for Linux environments.</li>
+            <li>Implemented <b>piping</b>, <b>I/O redirection</b>, and <b>background process handling</b>.</li>
+            <li>Designed core built-ins: <code>cd</code>, <code>pwd</code>, <code>jobs</code>, <code>exit</code>.</li>
+            <li>Handled <b>job control</b> and <b>signal interruptions</b> (Ctrl+C, Ctrl+Z) gracefully.</li>
+            <li>Focused on <b>process creation</b>, <b>parsing</b>, and <b>system-level programming</b>.</li>
+          </ul>
+          <a href="https://github.com/iParamModi/POSIX_Shell" class="btn">🔗 Explore Project</a>
+        </div>
+      </div>
+    </div>
 
-  <h2>Skills</h2>
-  <font size="5">
-    • HTML <br>
-    • CSS <br>
-    • JavaScript <br>
-    • C / C++
-  </font>
-  
-   <hr>
+    <div class="card">
+      <h2>Skills</h2>
+      <div class="skills">
+        <span>C</span> <span>C++</span> <span>DSA</span> <span>Linux</span>
+        <span>System Programming</span> <span>HTML</span> <span>CSS</span>
+        <span>OpenCV</span>
+      </div>
+    </div>
 
-  <h2>Contact</h2>
-  <font size="5">
-    Email: param.modi@students.iiit.ac.in <br>
-    Location: Hyderabad, India
-  </font>
+    <div class="card">
+      <h2>Achievements</h2>
+      <ul>
+        <li>All India Rank 96 in <b>PGEE 2025</b>.</li>
+        <li>Secured <b>99.34 percentile</b> in GATE CSE 2025 (Top 0.66%).</li>
+        <li>Secured <b>92.69 percentile</b> in GATE DSAI 2025.</li>
+        <li>C++ Programming Certificate (Instructor: Abdul Bari).</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Relevant Coursework</h2>
+      <p>Data Structures & Algorithms • Operating Systems • Computer Networks • Databases • Digital Logic • Theory of Computation</p>
+    </div>
+  </section>
+
+  <section class="socials">
+    <h2>Connect With Me</h2>
+    <a href="mailto:parammodi373@gmail.com" class="email"><i class="fas fa-envelope"></i> Email</a>
+    <a href="https://github.com/iParamModi" class="github"><i class="fab fa-github"></i> GitHub</a>
+    <a href="https://leetcode.com/u/param_modi07" class="leetcode"><i class="fas fa-code"></i> LeetCode</a>
+    <a href="https://linkedin.com/in/param-modi369" class="linkedin"><i class="fab fa-linkedin"></i> LinkedIn</a>
+  </section>
+
+  <footer>
+    © 2025 Param Modi | Built with ❤️ and Coffee ☕
+  </footer>
 
 </body>
 </html>
